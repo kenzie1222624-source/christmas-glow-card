@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cosmo 送你一張聖誕祝福卡｜微光聖誕</title>
+  <meta name="description" content="有些謝謝，想好好對你說。打開這張微光聖誕卡，收下這份溫暖的心意。">
+  <meta name="theme-color" content="#0b241b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cosmo 送你一張聖誕祝福卡">
+  <meta property="og:description" content="有些謝謝，想好好對你說。點開卡片，收下這份微光。">
+  <meta property="og:url" content="https://kenzie1222624-source.github.io/christmas-glow-card/">
+  <meta property="og:image" content="https://kenzie1222624-source.github.io/christmas-glow-card/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2a20'/%3E%3Cpath d='M32 8c1.8 13 8.2 19.4 21.2 21.2C40.2 31 33.8 37.4 32 50.4 30.2 37.4 23.8 31 10.8 29.2 23.8 27.4 30.2 21 32 8z' fill='%23e8c47a'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <div class="phone">
+    <button type="button" id="musicBtn" class="music-pill" aria-pressed="false" aria-label="開啟或關閉聖誕音樂">
+      <span class="note" aria-hidden="true">♪</span><span id="musicLabel">開啟聖誕音樂</span>
+    </button>
+
+    <!-- 信封頁 -->
+    <main id="envelopeView" class="view envelope-view">
+      <p class="eyebrow">微光聖誕 · 一份心意</p>
+      <h1 id="envTitle">Cosmo 送你一張卡</h1>
+      <p class="sub" id="envSub">給 每一位溫暖的朋友</p>
+
+      <div class="envelope-stage">
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="env-back"></div>
+          <div class="env-letter">
+            <svg class="letter-star" viewBox="0 0 24 24"><path d="M12 0c.8 6.6 4.6 10.4 12 12-7.4 1.6-11.2 5.4-12 12-.8-6.6-4.6-10.4-12-12C7.4 10.4 11.2 6.6 12 0z"/></svg>
+          </div>
+          <div class="flap flap-left"></div>
+          <div class="flap flap-right"></div>
+          <div class="flap flap-bottom"></div>
+          <div class="flap flap-top"></div>
+          <div class="seal"><svg viewBox="0 0 24 24"><path d="M12 0c.8 6.6 4.6 10.4 12 12-7.4 1.6-11.2 5.4-12 12-.8-6.6-4.6-10.4-12-12C7.4 10.4 11.2 6.6 12 0z"/></svg></div>
+        </div>
+      </div>
+
+      <p class="lead">有些謝謝，想好好對你說。</p>
+      <button type="button" id="openBtn" class="gold-btn">打開祝福卡</button>
+      <p class="footnote">把這份微光，送給你想起的那個人。</p>
+    </main>
+
+    <!-- 賀卡頁 -->
+    <main id="cardView" class="view card-view" hidden>
+      <p class="eyebrow">微光聖誕 · 一份心意</p>
+      <h1 id="cardTitle">Cosmo 送你一張卡</h1>
+      <p class="sub" id="cardSub">給 每一位溫暖的朋友</p>
+
+      <article class="card">
+        <div class="card-art">
+          <img id="cardArt" src="assets/card-art.svg" alt="Merry Christmas 彩繪玻璃聖誕卡" draggable="false">
+          <div class="card-message" id="cardMessage">
+            <p class="mini">A LITTLE GLOW, A CHRISTMAS WISH</p>
+            <p class="to" id="cardTo">給 每一位溫暖的朋友</p>
+            <h2>聖誕快樂</h2>
+            <p class="poem" id="cardPoem"></p>
+            <p class="sign" id="cardSign">— Cosmo</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button type="button" id="shareBtn">分享到 LINE <span aria-hidden="true">↗</span></button>
+          <button type="button" id="collectBtn" aria-pressed="false">收藏祝福卡</button>
+        </div>
+        <div class="card-brand">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.7 5.6 3.9 8.8 9.5 9.5-5.6.7-8.8 3.9-9.5 9.5-.7-5.6-3.9-8.8-9.5-9.5 5.6-.7 8.8-3.9 9.5-9.5z"/></svg>
+          <span>微光名片 · Glow Card</span>
+        </div>
+      </article>
+
+      <p class="lead">把這份微光，送給你想起的那個人。</p>
+      <button type="button" id="createBtn" class="gold-btn small">我也要送卡片給好友 <span aria-hidden="true">→</span></button>
+      <p class="footnote">登入或免費註冊，即可製作自己的聖誕卡。</p>
+    </main>
+  </div>
+
+  <!-- 自製賀卡表單 -->
+  <div class="modal" id="composer" hidden role="dialog" aria-modal="true" aria-labelledby="composerTitle">
+    <div class="sheet">
+      <button type="button" class="sheet-close" id="closeComposer" aria-label="關閉">×</button>
+      <h2 id="composerTitle">做一張自己的聖誕卡</h2>
+      <p class="tip">填好後會產生專屬連結，傳給朋友就能打開。</p>
+      <form id="composerForm">
+        <div class="field">
+          <label for="fFrom">你的名字</label>
+          <input id="fFrom" name="from" maxlength="16" placeholder="例如：Cosmo" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label for="fTo">給誰</label>
+          <input id="fTo" name="to" maxlength="24" placeholder="例如：每一位溫暖的朋友" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="fMsg">祝福內容（每行一句）</label>
+          <textarea id="fMsg" name="msg" maxlength="200"></textarea>
+        </div>
+        <div class="field">
+          <label for="fSign">署名（可不填，預設同你的名字）</label>
+          <input id="fSign" name="sign" maxlength="16" placeholder="Cosmo" autocomplete="off">
+        </div>
+        <div class="sheet-actions">
+          <button type="button" class="btn-ghost" id="cancelComposer">取消</button>
+          <button type="submit" class="btn-gold">產生我的賀卡</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "GreatVibes"; src: url("../assets/GreatVibes-Regular.ttf") format("truetype"); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    color: #f5efe2;
+    background: radial-gradient(75% 95% at 22% 0%, #1b5540 0%, #0d2f23 46%, #071b14 100%);
+  }
+  .frame { position: absolute; inset: 22px; border: 1px solid rgba(230, 196, 122, .32); border-radius: 20px; }
+  .glow { position: absolute; left: -140px; top: -180px; width: 720px; height: 720px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 210, 120, .18), transparent 65%); }
+  .copy { position: absolute; left: 86px; top: 112px; width: 660px; }
+  .eyebrow { font-size: 24px; font-weight: 500; letter-spacing: .28em; color: #d6b476; }
+  h1 { margin: 26px 0 0; font-family: "Noto Serif TC", "PMingLiU", serif; font-size: 76px; font-weight: 700; line-height: 1.26; letter-spacing: .02em; color: #fbf7ee; text-shadow: 0 4px 24px rgba(0, 0, 0, .35); }
+  .sub { margin: 24px 0 0; font-size: 30px; letter-spacing: .08em; color: rgba(245, 239, 226, .82); }
+  .btn { display: inline-block; margin-top: 42px; padding: 18px 54px; border-radius: 999px; background: linear-gradient(180deg, #f7e0a0, #e2b25c); color: #3d2c0d; font-size: 28px; font-weight: 700; letter-spacing: .12em; box-shadow: 0 12px 30px rgba(0, 0, 0, .35); }
+  .brand { position: absolute; left: 88px; bottom: 56px; display: flex; align-items: center; gap: 10px; font-size: 21px; letter-spacing: .14em; color: rgba(245, 239, 226, .55); }
+  .star { width: 26px; height: 26px; fill: #e6c47a; }
+  .art { position: absolute; right: 96px; top: 58px; width: 352px; height: 546px; transform: rotate(3.2deg); border-radius: 20px; overflow: hidden; box-shadow: 0 34px 70px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .08); }
+  .art img { display: block; width: 100%; height: auto; }
+  .script { position: absolute; right: 70px; top: 24px; font-family: "GreatVibes", cursive; font-size: 44px; color: #e8c47a; transform: rotate(-6deg); opacity: .95; }
+  .flake { position: absolute; border-radius: 50%; background: #fff; }
+  .sym { position: absolute; color: #fff; opacity: .22; font-family: "Segoe UI Symbol", sans-serif; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="frame"></div>
+  <i class="flake" style="left:60px;top:70px;width:5px;height:5px;opacity:.35"></i>
+  <i class="flake" style="left:640px;top:48px;width:4px;height:4px;opacity:.4"></i>
+  <i class="flake" style="left:80px;top:560px;width:6px;height:6px;opacity:.28"></i>
+  <i class="flake" style="left:720px;top:590px;width:4px;height:4px;opacity:.32"></i>
+  <i class="flake" style="left:1140px;top:430px;width:5px;height:5px;opacity:.3"></i>
+  <i class="sym" style="left:580px;top:90px;font-size:26px">❄</i>
+  <i class="sym" style="left:1080px;top:80px;font-size:30px">❄</i>
+  <i class="sym" style="left:40px;top:430px;font-size:24px">❄</i>
+  <div class="copy">
+    <div class="eyebrow">微光聖誕 · 一份心意</div>
+    <h1>Cosmo 送你<br>一張聖誕祝福卡</h1>
+    <div class="sub">有些謝謝，想好好對你說。</div>
+    <div class="btn">打開祝福卡</div>
+  </div>
+  <div class="brand">
+    <svg class="star" viewBox="0 0 24 24"><path d="M12 1.5c.7 5.6 3.9 8.8 9.5 9.5-5.6.7-8.8 3.9-9.5 9.5-.7-5.6-3.9-8.8-9.5-9.5 5.6-.7 8.8-3.9 9.5-9.5z"/></svg>
+    微光名片 · Glow Card
+  </div>
+  <div class="art"><img src="../assets/card-art.svg" alt=""></div>
+  <div class="script">Merry Christmas</div>
+</body>
+</html>

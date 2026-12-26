@@ -1,0 +1,52 @@
+{
+  "type": "flex",
+  "altText": "Cosmo 送你一張聖誕祝福卡",
+  "contents": {
+    "type": "bubble",
+    "hero": {
+      "type": "image",
+      "url": "https://YOUR-DOMAIN/assets/og-image.jpg",
+      "size": "full",
+      "aspectRatio": "1200:630",
+      "aspectMode": "cover"
+    },
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "text",
+          "text": "Cosmo 送你一張聖誕祝福卡",
+          "weight": "bold",
+          "size": "xl",
+          "color": "#213d30",
+          "wrap": true
+        },
+        {
+          "type": "text",
+          "text": "給 每一位溫暖的朋友 的一份心意。祝福遞封在信裡，打開看看吧。",
+          "wrap": true,
+          "size": "sm",
+          "color": "#6f6a5c",
+          "margin": "md"
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#1f5c45",
+          "action": {
+            "type": "uri",
+            "label": "打開祝福卡",
+            "uri": "https://YOUR-DOMAIN/"
+          }
+        }
+      ]
+    }
+  }
+}
