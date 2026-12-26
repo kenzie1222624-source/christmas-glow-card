@@ -127,6 +127,10 @@ h1 {
   50% { opacity: .55; transform: translateY(-2.5px) scale(1.06); }
 }
 
+/* 首頁（還沒寫信時）只留「寫信給朋友」一顆按鈕 */
+.create-mode .music-pill { display: none; }
+.create-mode .envelope-view .eyebrow { margin-top: calc(46px + env(safe-area-inset-top)); }
+
 /* ===== 信封 ===== */
 .envelope-view .eyebrow { margin-top: 32px; }
 .envelope-stage {

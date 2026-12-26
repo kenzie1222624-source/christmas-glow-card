@@ -28,6 +28,14 @@
   state.poem = clip(cleanMsg(params.get('msg')), 220);
   state.sign = clip(clean(params.get('sign')) || state.from, 16);
 
+  // 網址有帶卡片參數 = 朋友收到賀卡；否則首頁只顯示「寫信給朋友」一顆按鈕
+  let greeting = ['from', 'to', 'msg', 'sign'].some((k) => (params.get(k) || '').trim() !== '');
+
+  function applyMode() {
+    document.body.classList.toggle('create-mode', !greeting);
+    $('openBtn').textContent = greeting ? '打開祝福卡' : '寫信給朋友';
+  }
+
   function applyState() {
     const name = `${state.from} 送你一張卡`;
     const sub = `給 ${state.to}`;
@@ -90,6 +98,7 @@
   let opening = false;
 
   $('openBtn').addEventListener('click', () => {
+    if (!greeting) { openComposer(); return; }
     if (opened || opening) return;
     opening = true;
     envelope.classList.add('open');
@@ -199,10 +208,12 @@
       history.replaceState(null, '', location.pathname + (query ? '?' + query : ''));
     } catch (err) { /* file:// 可能不允許改網址，忽略 */ }
 
+    greeting = true;
+    applyMode();
     applyState();
     closeComposer();
     resetToEnvelope();
-    toast('已為你產生專屬賀卡，打開看看吧');
+    toast('已完成，按「打開祝福卡」看看吧');
   });
 
   /* ---------- 聖誕音樂盒（Web Audio 合成，無外部音檔） ---------- */
@@ -346,5 +357,6 @@
   /* ---------- 初始化 ---------- */
   initSnow();
   applyState();
+  applyMode();
   renderSaved();
 })();
