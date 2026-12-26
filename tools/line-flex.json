@@ -5,7 +5,7 @@
     "type": "bubble",
     "hero": {
       "type": "image",
-      "url": "https://YOUR-DOMAIN/assets/og-image.jpg",
+      "url": "https://kenzie1222624-source.github.io/christmas-glow-card/assets/og-image.jpg",
       "size": "full",
       "aspectRatio": "1200:630",
       "aspectMode": "cover"
@@ -43,7 +43,7 @@
           "action": {
             "type": "uri",
             "label": "打開祝福卡",
-            "uri": "https://YOUR-DOMAIN/"
+            "uri": "https://kenzie1222624-source.github.io/christmas-glow-card/"
           }
         }
       ]

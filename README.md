@@ -1,5 +1,7 @@
 # 微光聖誕卡（LINE 分享式聖誕賀卡）
 
+已上線：https://kenzie1222624-source.github.io/christmas-glow-card/
+
 仿照「Cosmo 送你一張聖誕祝福卡」影片流程做的靜態網頁：深綠信封頁 → 打開賀卡 → 彩繪玻璃聖誕卡 → 分享到 LINE／收藏 → 自製賀卡給好友。所有圖像與音樂都是原創或程式產生，沒有使用原站素材。
 
 ## 直接使用
@@ -28,16 +30,15 @@ index.html?from=Kenzie&to=媽咪&msg=第一行%0A第二行%0A第三行&sign=Kenz
 
 ## 部署成手機可開的網址
 
-1. 把整個 `christmas-card` 資料夾上傳到 Cloudflare Pages、GitHub Pages 或 Netlify（拖曳資料夾即可）
-2. 部署後把 `index.html` 裡的 `og:image` 改成完整網址，例如 `https://你的網域/assets/og-image.jpg`，分享到 LINE 才會有預覽圖
+1. 目前已部署在 GitHub Pages（原始碼：https://github.com/kenzie1222624-source/christmas-glow-card），`og:image` 已填好完整網址，分享到 LINE 會有預覽圖
+2. 如果改放到別的網域，記得把 `index.html` 的 `og:url`、`og:image` 改成新網址
 3. 手機打開網址就能用；「分享到 LINE」會複製連結並開啟 LINE 分享
 
 ## LINE 聊天室大卡片（選用）
 
 影片中聊天室那張「打開祝福卡」卡片是 LINE 官方帳號的 Flex Message，需要你自己的 LINE 官方帳號與 Messaging API Token 才能發送，無法只靠網頁產生。
 
-- 已附現成模板：`tools/line-flex.json`，把 `YOUR-DOMAIN` 換成你的網址
-- 用 LINE Messaging API 的 push / broadcast 訊息（`messages` 放入這份 JSON）即可在聊天室出現圖文卡片
+- 已附現成模板：`tools/line-flex.json`（已填好目前網址），可直接放進 LINE Messaging API 的 push / broadcast 訊息，聊天室就會出現圖文卡片
 - 沒有官方帳號時，直接用「分享到 LINE」傳網址，LINE 會依 `og:image` 顯示預覽
 
 ## 檔案
